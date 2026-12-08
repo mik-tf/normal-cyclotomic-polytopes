@@ -1,0 +1,20 @@
+import EvenBeckHosten
+
+#print axioms EvenBeckHosten.A0_decomp
+#print axioms EvenBeckHosten.Y0_line_sums_zero
+#print axioms EvenBeckHosten.extenders_line_sums_zero
+#print axioms EvenBeckHosten.base_and_extenders_tight_margin
+#print axioms EvenBeckHosten.potential_zero_on_TU
+#print axioms EvenBeckHosten.potential_zero_on_TV
+#print axioms EvenBeckHosten.potential_zero_on_TW
+#print axioms EvenBeckHosten.A0_rank_uniqueness
+#print axioms EvenBeckHosten.eight_octant_box_relation
+#print axioms EvenBeckHosten.eight_octant_line_sums_zero
+#print axioms EvenBeckHosten.eight_octant_tight_and_margin
+#print axioms EvenBeckHosten.eight_octant_rank_uniqueness
+#print axioms EvenBeckHosten.eight_octant_primitive_and_pm2
+#print axioms EvenBeckHosten.box_orthogonality_zero
+#print axioms EvenBeckHosten.eight_octant_signed_sum_zero
+#print axioms EvenBeckHosten.signed_lemma_e_integrality
+#print axioms EvenBeckHosten.signed_lemma_e_obstruction
+#print axioms EvenBeckHosten.even_tensor_lift_strict_bound

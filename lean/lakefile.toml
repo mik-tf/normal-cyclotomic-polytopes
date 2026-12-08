@@ -1,0 +1,6 @@
+name = "EvenBeckHosten"
+version = "0.1.0"
+defaultTargets = ["EvenBeckHosten"]
+
+[[lean_lib]]
+name = "EvenBeckHosten"

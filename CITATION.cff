@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Complete characterization of normal cyclotomic polytopes"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+abstract: >-
+  We prove that for every positive integer m >= 1, the cyclotomic polytope C_m = conv(mu_m) is normal if and only if m has at most two distinct odd prime factors, completely settling the Beck and Hosten (2006) normality problem. Combining Beck and Hosten's theorem for at most two distinct odd prime factors with our prior theorem for all odd m with at least three distinct prime factors (doi:10.5281/zenodo.24962130), we prove non-normality for every even integer m with at least three distinct odd prime factors via Signed Lemma E, a universal 8-octant even splicing construction from C_210 with three tiny 2D parity-balanced extenders (common denominator 84, uniform off-support bound 6/7), and free-sum plus odd-prime tensor lifting. All 18 core algebraic theorems are machine-checked in Lean 4 v4.36.0 (zero external dependencies, zero sorry, standard axioms only), and 12/12 exact zero-float Q(zeta_m) checks pass up to C_2002 (phi = 720) and C_2310 (phi = 480).
+version: "1.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/mik-tf/normal-cyclotomic-polytopes"
+license: CC-BY-4.0
+keywords:
+  - Cyclotomic polytopes
+  - Integer decomposition property
+  - Normal polytopes
+  - Roots of unity
+  - Centrally symmetric polytopes
+  - Lean 4
