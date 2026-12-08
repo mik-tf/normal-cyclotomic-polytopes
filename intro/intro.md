@@ -56,7 +56,7 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 
 # Read the research paper {#sec.read .unnumbered}
 
-This introductory text accompanies *Complete characterization of normal cyclotomic polytopes*, by Michaël Perreault, stored in the same repository (`paper.md`).
+This introductory text accompanies *Complete characterization of normal cyclotomic polytopes*, by Michaël Perreault, archived at [doi:10.5281/zenodo.24963996](https://doi.org/10.5281/zenodo.24963996) and stored in the same repository (`paper.md`).
 
 # References {#sec.refs .unnumbered}
 

@@ -21,8 +21,8 @@ Date: 2026-12-08
 
 | Artifact | SHA-256 |
 |---|---|
-| `paper.md` | `a8a13d36f2cb8f3d4d7e4777acfb87e1b2fff934d83ecc0fc95c4cf20e2f5b4a` |
-| `intro/intro.md` | `927bdc21eb06d89ea8cf302c63748c615d1d7701a7917aa7c6bf03a3d0bea249` |
+| `paper.md` | `b2fb94e75fe7209809b4e08ac8852ad0b8d2fc4014760e24202ac542ba043ec8` |
+| `intro/intro.md` | `45db6e9e268fc7fb027b650d33ba7a66b043d74d1ae8fa0d88aa9453c1d5dd76` |
 | `code/verify_even_universal.py` | `2179562b5b157ba8943412b8584d9cf748e62aed4c8c9d707b94a9d04f21ddf1` |
 | `code/even_verification_results.json` | `1caf7bad37a91f7e46173a55b5aa2bd9c552be961b584da4c8673e754cfbef05` |
 | `lean/EvenBeckHosten/Core.lean` | `7c396f0519cd350bdc099a32d51acbc4f6828b4cba589c6a2d36fb1defc57e6b` |

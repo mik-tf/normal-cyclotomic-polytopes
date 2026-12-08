@@ -2,6 +2,8 @@
 
 Author: Michaël Perreault (ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658))
 
+Archived at Zenodo: [doi:10.5281/zenodo.24963996](https://doi.org/10.5281/zenodo.24963996)
+
 ## Main Theorem
 
 For every positive integer $m \ge 1$, the cyclotomic polytope $C_m = \mathrm{conv}(\mu_m) \subset \mathbb{Z}[\zeta_m] \otimes \mathbb{R} \cong \mathbb{R}^{\varphi(m)}$ is normal (has the integer decomposition property) **if and only if** $m$ has at most two distinct odd prime factors.
