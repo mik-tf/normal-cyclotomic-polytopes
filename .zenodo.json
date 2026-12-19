@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>We prove that for every positive integer m &gt;= 1, the cyclotomic polytope C_m = conv(mu_m) is normal if and only if m has at most two distinct odd prime factors, completely settling the Beck and Hosten (2006) normality problem. We settle the entire even regime via Signed Lemma E, a universal 8-octant even splicing construction from C_210 with three 2D parity-balanced extenders (common denominator 84, uniform off-support margin 6/7), and free-sum plus odd-prime tensor lifting. All 18 core algebraic theorems are machine-checked in Lean 4 v4.36.0 (zero external dependencies, zero sorry, standard axioms only), and 12/12 exact zero-float Q(zeta_m) checks pass up to C_2002 (phi = 720) and C_2310 (phi = 480).</p>",
+  "description": "<p>We prove that for every positive integer m &gt;= 1, the cyclotomic polytope C_m = conv(mu_m) is normal if and only if m has at most two distinct odd prime factors, answering the normality question raised by Beck and Hosten (2006) in connection with Parker's conjecture. We settle the entire even regime via Signed Lemma E, a universal 8-octant even splicing construction from C_210 with three 2D parity-balanced extenders (common denominator 84, uniform off-support margin 6/7), and free-sum plus odd-prime tensor lifting. All 18 theorems of the combinatorial core (including rank uniqueness for all a, b, c) are machine-checked in Lean 4 v4.36.0 (zero external dependencies, zero sorry, standard axioms only), while the CRT box-model equivalence and Beck and Hosten's Corollary 9 remain in the written paper; 12/12 exact zero-float Q(zeta_m) checks pass up to C_2002 (phi = 720) and C_2310 (phi = 480). Version 1.1 corrects one statement of version 1.0.1 and clarifies the framing and Lean 4 scope; see the Version history.</p>",
   "keywords": [
     "Cyclotomic polytopes",
     "Integer decomposition property",
@@ -19,7 +19,7 @@
     "Lean 4"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.1",
+  "version": "1.1",
   "related_identifiers": [
     {
       "identifier": "https://github.com/mik-tf/normal-cyclotomic-polytopes",

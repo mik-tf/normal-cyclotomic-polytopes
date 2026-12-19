@@ -1,7 +1,7 @@
 # Provenance of "Complete characterization of normal cyclotomic polytopes"
 
 Author: Michaël Perreault (Independent researcher, ORCID https://orcid.org/0009-0003-0017-7658)
-Date: 2026-12-08
+Date: 2026-12-19
 
 ## Timeline
 
@@ -11,6 +11,7 @@ Date: 2026-12-08
 | 2026-12-08 | Construction of three 2D parity-balanced extenders `(B_U, E_U)` (`5x7`, denom 3), `(B_V, E_V)` (`3x7`, denom 4), and `(B_W, E_W)` (`3x5`, denom 3) with connected complement bipartite graphs `G_{T_U}, G_{T_V}, G_{T_W}` and single corner vector `q_tot = (1, 0, -1, 0, 0)`, yielding the Universal 8-Octant Even Splicing Theorem for all odd `P >= 3, Q >= 5, R >= 7`. |
 | 2026-12-08 | Complete lifting closure via exact free-sum prime-power decomposition `Phi_{r k_0}(x) = Phi_{k_0}(x^r)` and odd-prime tensor lifting without any smallest-prime restriction, completing the full characterization of normal cyclotomic polytopes for every positive integer `m >= 1`. |
 | 2026-12-08 | Machine-checked formalization of all 18 core algebraic theorems in Lean 4 `v4.36.0` (`lean/EvenBeckHosten/Core.lean`, zero external dependencies, zero `sorry`, standard axioms only), independent 12/12 zero-float exact `Q(zeta_m)` verification up to `C_2002` (`phi = 720`) and `C_2310` (`phi = 480`), vector figures (`make_figures.py`), manuscript (`paper.md`), and companion introduction (`intro/intro.md`). |
+| 2026-12-19 | Version 1.1 errata and clarity revision: corrected the `C_105` face minimum cited from [Per26a] (`min Y = -2`), refined Beck and Hosten (2006) framing, clarified Lean 4 combinatorial-core scope vs written CRT box-model equivalence and Corollary 9, standardized page-1 front matter, added prose between Tables 1/3 and Figures 1/3, and added the Version history section after References. |
 
 ## Verification Summary
 
@@ -21,8 +22,8 @@ Date: 2026-12-08
 
 | Artifact | SHA-256 |
 |---|---|
-| `paper.md` | `b2fb94e75fe7209809b4e08ac8852ad0b8d2fc4014760e24202ac542ba043ec8` |
-| `intro/intro.md` | `45db6e9e268fc7fb027b650d33ba7a66b043d74d1ae8fa0d88aa9453c1d5dd76` |
+| `paper.md` | `983cb7aa83582ba25418f9fa48a8549d98272e4d38d1ec1cdf6618e529c55699` |
+| `intro/intro.md` | `8b49a111888e7db0e3bfda7c62eb07acec0fff9fb68fb2511269062202582b1a` |
 | `code/verify_even_universal.py` | `2179562b5b157ba8943412b8584d9cf748e62aed4c8c9d707b94a9d04f21ddf1` |
 | `code/even_verification_results.json` | `1caf7bad37a91f7e46173a55b5aa2bd9c552be961b584da4c8673e754cfbef05` |
 | `lean/EvenBeckHosten/Core.lean` | `7c396f0519cd350bdc099a32d51acbc4f6828b4cba589c6a2d36fb1defc57e6b` |

@@ -1,8 +1,8 @@
 ---
 title: "Complete characterization of normal cyclotomic polytopes"
-description: "We prove that for every positive integer m >= 1, the cyclotomic polytope C_m is normal if and only if m has at most two distinct odd prime factors, completing the Beck and Hosten (2006) normality problem by settling the entire even regime via a universal 8-octant splicing construction, free-sum and tensor lifting, 18 Lean 4 theorems, and 12/12 zero-float Q(zeta_m) checks."
+description: "We prove that for every positive integer m >= 1, the cyclotomic polytope C_m is normal if and only if m has at most two distinct odd prime factors, answering the normality question raised by Beck and Hosten (2006) in connection with Parker's conjecture by settling the entire even regime via a universal 8-octant splicing construction, free-sum and tensor lifting, 18 Lean 4 theorems covering the combinatorial core, and 12/12 zero-float Q(zeta_m) checks."
 author: "Michaël Perreault"
-date: "2026-12-08"
+date: "2026-12-19"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,11 +18,11 @@ date_footer: "YYYY-MM-DD"
 header_title: "Complete characterization of normal cyclotomic polytopes"
 ---
 
-*Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658. Archived at [doi:10.5281/zenodo.24963996](https://doi.org/10.5281/zenodo.24963996).*
-
-**Abstract.** The cyclotomic polytope $C_m = \mathrm{conv}(\mu_m) \subset \mathbb{Z}[\zeta_m] \otimes \mathbb{R} \cong \mathbb{R}^{\varphi(m)}$ is the convex hull of the $m$-th roots of unity, introduced by Beck and Hoşten [BH06] in their study of growth series of cyclotomic lattices. Beck and Hoşten proved that $C_m$ is normal whenever $m$ has at most two distinct odd prime factors, while recent work [Per26a, Per26b] proved that $C_m$ is not normal for every odd integer $m$ with at least three distinct prime factors. The entire even regime ($2 \mid m$ with at least three distinct odd prime factors, starting at $m = 210 = 2 \cdot 3 \cdot 5 \cdot 7$) remained open because central symmetry $C_m = -C_m$ forces every face functional to satisfy $|Y| \le 1$ on all roots of unity. Here we prove that $C_m$ is not normal for every even integer $m$ with at least three distinct odd prime factors, thereby completing the exact characterization for all positive integers $m \ge 1$: *$C_m$ is normal if and only if $m$ has at most two distinct odd prime factors.* Our proof introduces a Signed Lemma E for centrally symmetric polytopes together with a single universal 8-octant even splicing construction on $[P] \times [Q] \times [R]$ for all odd $P \ge 3$, $Q \ge 5$, $R \ge 7$, built from one explicit $3 \times 5 \times 7$ base face ($C_{210}$, $|S_0| = 31$, $h_0 = 14$, denominators dividing $7$) and three tiny 2D parity-balanced extenders (denominators dividing $3$ and $4$, common denominator $84$, uniform off-support margin $|Y| \le 6/7$). We prove exact 1-dimensional rank uniqueness for all $P \ge 3$, $Q \ge 5$, $R \ge 7$ via three explicit complement bipartite spanning trees, and extend to every even multiple $m$ via free-sum prime-power lifting and odd-prime tensor lifting without any smallest-prime restriction. All 18 core algebraic theorems are machine-checked in Lean 4 (`v4.36.0`, zero external dependencies, zero `sorry`, standard axioms only), and the resulting faces are verified in exact zero-float $\mathbb{Q}(\zeta_m)$ arithmetic across 12 cases up to $C_{2002}$ ($\varphi = 720$) and $C_{2310}$ ($\varphi = 480$).
+**Abstract.** The cyclotomic polytope $C_m = \mathrm{conv}(\mu_m) \subset \mathbb{Z}[\zeta_m] \otimes \mathbb{R} \cong \mathbb{R}^{\varphi(m)}$ is the convex hull of the $m$-th roots of unity, introduced by Beck and Hoşten [BH06] in their study of growth series of cyclotomic lattices. Beck and Hoşten proved that $C_m$ is normal whenever $m$ has at most two distinct odd prime factors, and raised the normality of $C_{105}$ in connection with Parker's conjecture; recent work [Per26a, Per26b] proved that $C_m$ is not normal for every odd integer $m$ with at least three distinct prime factors. The entire even regime ($2 \mid m$ with at least three distinct odd prime factors, starting at $m = 210 = 2 \cdot 3 \cdot 5 \cdot 7$) remained open because central symmetry $C_m = -C_m$ forces every face functional to satisfy $|Y| \le 1$ on all roots of unity. Here we prove that $C_m$ is not normal for every even integer $m$ with at least three distinct odd prime factors, thereby completing the exact characterization for all positive integers $m \ge 1$: *$C_m$ is normal if and only if $m$ has at most two distinct odd prime factors.* Our proof introduces a Signed Lemma E for centrally symmetric polytopes together with a single universal 8-octant even splicing construction on $[P] \times [Q] \times [R]$ for all odd $P \ge 3$, $Q \ge 5$, $R \ge 7$, built from one explicit $3 \times 5 \times 7$ base face ($C_{210}$, $|S_0| = 31$, $h_0 = 14$, denominators dividing $7$) and three tiny 2D parity-balanced extenders (denominators dividing $3$ and $4$, common denominator $84$, uniform off-support margin $|Y| \le 6/7$). We prove exact 1-dimensional rank uniqueness for all $P \ge 3$, $Q \ge 5$, $R \ge 7$ via three explicit complement bipartite spanning trees, and extend to every even multiple $m$ via free-sum prime-power lifting and odd-prime tensor lifting without any smallest-prime restriction. All 18 theorems of the combinatorial core (including rank uniqueness for all $a, b, c \in \mathbb{N}$) are machine-checked in Lean 4 (`v4.36.0`, zero external dependencies, zero `sorry`, standard axioms only), while the CRT box-model equivalence and Beck and Hoşten's Corollary 9 remain in the written proof; the resulting faces are also verified in exact zero-float $\mathbb{Q}(\zeta_m)$ arithmetic across 12 cases up to $C_{2002}$ ($\varphi = 720$) and $C_{2310}$ ($\varphi = 480$). Version 1.1 corrects one statement of version 1.0.1 and clarifies the framing and Lean 4 scope; see the Version history.
 
 **Keywords.** Cyclotomic polytopes; Integer decomposition property; Normal polytopes; Roots of unity; Centrally symmetric polytopes; Lean 4.
+
+*Version 1.1, 2026-12-19. Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658. Archived at doi:10.5281/zenodo.24963996. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -30,9 +30,9 @@ Let $\mu_m = \{1, \zeta_m, \dots, \zeta_m^{m-1}\}$ be the group of $m$-th roots 
 
 Beck and Hoşten [BH06] introduced $C_m$ to investigate growth series of cyclotomic lattices and proved that $C_m$ is normal whenever $m$ has at most two distinct odd prime factors. More precisely, $C_1 = \{1\}$ is a single point, and for every $m \ge 2$ with at most two distinct odd prime factors (that is, $m = 2^a$, $p^b$, $2^a p^b$, $p^b q^c$, or $2^a p^b q^c$, including $C_{30}$, $C_{42}$, $C_{60}$, $C_{70}$, $C_{84}$, $C_{120}$, and $C_{140}$), Beck and Hoşten [BH06, Theorem 7, Lemma 11, and Theorem 13] established that $C_m$ decomposes as a free sum of copies of $C_{\mathrm{rad}(m)}$ whose vertex matrix is totally unimodular, yielding a unimodular triangulation and hence normality.
 
-When $m$ has at least three distinct odd prime factors, total unimodularity fails [BH06, Section 3]. For odd $m$, non-normality was first established at $m = 105 = 3 \cdot 5 \cdot 7$ and for all odd multiples of $3$ or $385$ with at least three distinct prime factors in [Per26a], and then proved for every odd integer $m$ with at least three distinct prime factors in [Per26b] via a uniform $Z_2 \times Z_2$-symmetric $5 \times 5 \times 5$ block family and Bernstein positivity.
+When $m$ has at least three distinct odd prime factors, total unimodularity fails [BH06, Section 3], and Beck and Hoşten raised the normality of $C_{105}$ in connection with Parker's conjecture [BH06, pp. 13-14]. For odd $m$, non-normality was first established at $m = 105 = 3 \cdot 5 \cdot 7$ and for all odd multiples of $3$ or $385$ with at least three distinct prime factors in [Per26a], and then proved for every odd integer $m$ with at least three distinct prime factors in [Per26b] via a uniform $Z_2 \times Z_2$-symmetric $5 \times 5 \times 5$ block family and Bernstein positivity.
 
-That left open the entire even half of the problem: every even integer $m$ with at least three distinct odd prime factors, beginning at $m = 210 = 2 \cdot 3 \cdot 5 \cdot 7$. When $m = 2k$ with $k$ odd, the ring of integers is unchanged ($L_{2k} = L_k$, $\varphi(2k) = \varphi(k)$), while the vertex set doubles to the centrally symmetric set $\mu_{2k} = \mu_k \cup (-\mu_k)$. Consequently, $C_{2k} = \mathrm{conv}(C_k \cup (-C_k))$ is centrally symmetric, and any face functional $Y$ must satisfy $|Y(w)| \le 1$ on every $w \in \mu_k$. Every one-sided odd witness from [Per26a, Per26b] violates $Y \ge -1$ (for instance, the $C_{105}$ face reaches $Y = -3$ and the uniform odd family reaches $Y \approx -2.5$), so a genuinely symmetric construction is required.
+That left open the entire even half of the classification: every even integer $m$ with at least three distinct odd prime factors, beginning at $m = 210 = 2 \cdot 3 \cdot 5 \cdot 7$. When $m = 2k$ with $k$ odd, the ring of integers is unchanged ($L_{2k} = L_k$, $\varphi(2k) = \varphi(k)$), while the vertex set doubles to the centrally symmetric set $\mu_{2k} = \mu_k \cup (-\mu_k)$. Consequently, $C_{2k} = \mathrm{conv}(C_k \cup (-C_k))$ is centrally symmetric, and any face functional $Y$ must satisfy $|Y(w)| \le 1$ on every $w \in \mu_k$. Every one-sided odd witness from [Per26a, Per26b] violates $Y \ge -1$ (for instance, the $C_{105}$ faces in [Per26a] reach $\min Y = -2$, and the uniform odd family in [Per26b] attains minima in $[-3.375, -2.5]$), so a genuinely symmetric construction is required.
 
 In this paper we settle the even regime completely and unconditionally, completing the classification of normal cyclotomic polytopes for every positive integer $m \ge 1$.
 
@@ -234,6 +234,8 @@ Let $P \ge 3$, $Q \ge 5$, and $R \ge 7$ be arbitrary odd integers, so that $P - 
 | 8 (corner) | $i\ge 3, j<5, l\ge 7$ | $-q_{\mathrm{tot}}(j)$ | $(-1)^{i+l} z(j)$ | $28 (-1)^{i+l} (3 z)$ |
 | 5, 6, 7 | $j\ge 5$ ($i\ge 3$ or $l\ge 7$) | $0$ | $0$ | $0$ |
 
+In Table 1, every entry of $84 Y$ is an exact integer lying in $[-84, 84]$, with $\pm 84$ attained solely on the support of $A$ and every off-support entry bounded in absolute value by $72 = 84 \cdot (6/7)$. Figure 1 visualizes this octant decomposition across the base slab and extended slab.
+
 ![Universal 8-Octant Even Splicing layout on the active base slab and extended slab.](figures/fig1_eight_octants.pdf){width=98%}
 
 Figure 1 shows how the absence of corner terms along axes 1 and 3 makes three of the four outer corners (Octants 5, 6, and 7) vanish identically, while the single active corner (Octant 8) carries the rank-1 relation $-q_{\mathrm{tot}}(j)$ paired with the checkerboard-alternating functional $(-1)^{(i-3)+(l-7)} z(j)$. Because $P - 3$, $Q - 5$, and $R - 7$ are all even, every alternating strip sums to zero along every extended axis.
@@ -390,7 +392,7 @@ To eliminate any possibility of arithmetic slips in the finite tables, octant bo
 
 ## Standalone Lean 4 formalization {#sec.lean}
 
-The directory `lean/` contains a self-contained Lean 4 (`v4.36.0`) formalization (`lean/EvenBeckHosten/Core.lean`, zero external dependencies, zero `sorry`) verified with `lake build && lake env lean AxiomCheck.lean` (0 errors, 0 warnings, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only). All 18 machine-checked theorems are listed in Table 2.
+The directory `lean/` contains a self-contained Lean 4 (`v4.36.0`) formalization (`lean/EvenBeckHosten/Core.lean`, zero external dependencies, zero `sorry`) verified with `lake build && lake env lean AxiomCheck.lean` (0 errors, 0 warnings, standard axioms `propext`, `Classical.choice`, and `Quot.sound` only). The Lean development covers the combinatorial core of the proof (the finite table identities, the 8-octant box relation, zero line sums, tightness and uniform margin, 1-dimensional rank uniqueness for all $a, b, c \in \mathbb{N}$, orthogonality, integrality, the Signed Lemma E decomposition obstruction, and the tensor-lift contraction bound). The CRT box-model equivalence connecting tables on $[P] \times [Q] \times [R]$ to $\mathbb{Q}(\zeta_{2PQR})$ and Beck and Hoşten's Corollary 9 ($C_m \cap L_m = \mu_m \cup \{0\}$) remain in the written paper (Sections 2 and 5). All 18 machine-checked theorems are listed in Table 2.
 
 | Theorem in `EvenBeckHosten.Core` | Content verified |
 |---|---|
@@ -432,6 +434,8 @@ Independently of the CRT box model, `code/verify_even_universal.py` (pure intege
 | 1260 | $2^2 \cdot 3^2 \cdot 5 \cdot 7$ | 288 | 31 | 30 | 14 | 1/2 | $6/7$ | Free-sum ($2^2 3^2$) |
 | 2310 | $2 \cdot 3 \cdot 5 \cdot 7 \cdot 11$ | 480 | 31 | 30 | 14 | 1/2 | $6/7$ | Tensor (4 primes) |
 
+Across all twelve rows of Table 3, the exact $\mathbb{Q}(\zeta_m)$ verifier confirms the predicted tight support size $|S|$, rank $|S| - 1$, witness degree $h$, signed even-entry multiplicities, and uniform off-support bound $6/7$. Figure 3 presents the complete classification diagram alongside this verification ladder.
+
 ![Complete characterization of normal cyclotomic polytopes across all positive integers and the 12/12 exact zero-float verification ladder.](figures/fig3_even_verification_ladder.pdf){width=98%}
 
 Figure 3 summarizes both the complete classification of all cyclotomic polytopes $C_m$ ($m \ge 1$) and the verified ladder spanning direct 8-octant triples up to $C_{2002}$ ($\varphi = 720$), even and odd prime-power free-sum lifts ($2^2$, $3^2$, $5^2$, and $2^2 \cdot 3^2$), and the four-odd-prime tensor lift $C_{2310}$ ($\varphi = 480$). Every case hits the exact predicted values of $|S|$, rank, $h$, and uniform off-support bound $6/7$.
@@ -446,7 +450,15 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 
 # References {#sec.refs .unnumbered}
 
-- [BG09] W. Bruns and J. Gubeladze, *Polytopes, Rings, and K-Theory*, Springer Monographs in Mathematics, Springer, New York, 2009. [doi:10.1007/b105283](https://doi.org/10.1007/b105283)
-- [BH06] M. Beck and S. Hoşten, "Cyclotomic polytopes and growth series of cyclotomic lattices", *Math. Res. Lett.* 13 (2006), no. 4, 607 to 622. [doi:10.48550/arXiv.math/0508136](https://doi.org/10.48550/arXiv.math/0508136)
-- [Per26a] M. Perreault, "Non-normal cyclotomic polytopes for odd $m$ with at least three distinct primes and $3 \mid m$ or $385 \mid m$", Zenodo preprint, 2026. [doi:10.5281/zenodo.24940663](https://doi.org/10.5281/zenodo.24940663)
-- [Per26b] M. Perreault, "Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors", Zenodo preprint, 2026. [doi:10.5281/zenodo.24962130](https://doi.org/10.5281/zenodo.24962130)
+- [BG09] W. Bruns and J. Gubeladze, *Polytopes, Rings, and K-Theory*, Springer Monographs in Mathematics, Springer, New York, 2009, doi:10.1007/b105283.
+- [BH06] M. Beck and S. Hoşten, "Cyclotomic polytopes and growth series of cyclotomic lattices", *Math. Res. Lett.* 13 (2006), no. 4, 607 to 622, doi:10.48550/arXiv.math/0508136.
+- [Per26a] M. Perreault, "Non-normal cyclotomic polytopes for odd $m$ with at least three distinct primes and $3 \mid m$ or $385 \mid m$", Zenodo preprint, 2026, doi:10.5281/zenodo.24940663.
+- [Per26b] M. Perreault, "Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors", Zenodo preprint, 2026, doi:10.5281/zenodo.24962130.
+
+# Version history {#sec.version-history .unnumbered}
+
+**Version 1.1 (19 December 2026).** Corrected the minimum value cited for the $C_{105}$ face functional of [Per26a] in the Introduction from $Y = -3$ to $\min Y = -2$, and updated the range noted for the uniform odd family of [Per26b] to $[-3.375, -2.5]$. Replaced "the Beck and Hosten normality problem" in the metadata and framing with "the normality question raised by Beck and Hosten in connection with Parker's conjecture". Clarified in the Abstract and Section 6.1 that the standalone Lean 4 development covers the combinatorial core (including 1-dimensional rank uniqueness for all $a, b, c \in \mathbb{N}$), while the CRT box-model equivalence and Beck and Hoşten's Corollary 9 remain in the written paper. Standardized page-1 front matter, added explanatory prose separating Tables 1 and 3 from Figures 1 and 3, and formatted reference DOIs for automated bibliography checks. No theorem, constant, or certificate changed.
+
+**Version 1.0.1 (8 December 2026).** Added the Zenodo Concept DOI (`10.5281/zenodo.24963996`) to the manuscript, companion introduction, and metadata.
+
+**Version 1.0 (8 December 2026).** Initial public release.
